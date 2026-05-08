@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Professional Portfolio</title>
+    <meta name="description" content="Learn more about my background, skills, and professional journey.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    
+    <nav>
+        <a href="index.html" class="logo">Port<span>folio</span>.</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+        </ul>
+        <a href="mailto:contact@example.com" class="contact-btn">Hire Me</a>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>About <span>Me</span></h1>
+            <p>My professional background and expertise</p>
+        </div>
+        
+        <div class="glass-card" style="max-width: 900px; margin: 0 auto;">
+            <div style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="ChatGPT%20Image%20May%208%2C%202026%2C%2004_53_34%20PM.png" alt="Profile" style="width: 100%; border-radius: 16px; border: 1px solid var(--border-color);">
+                </div>
+                <div style="flex: 2; min-width: 300px;">
+                    <h2 style="font-size: 32px; margin-bottom: 20px;">Dedicated to Excellence & Innovation</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 16px;">
+                        I am a highly motivated professional with a strong foundation in modern technologies and design principles. My journey is driven by a passion for solving complex problems and creating impactful, user-centric solutions.
+                    </p>
+                    <p style="color: var(--text-secondary); margin-bottom: 30px; font-size: 16px;">
+                        With experience spanning across multiple disciplines, I bring a unique perspective to every project I undertake. I believe in continuous learning, adapting to new trends, and maintaining a high standard of quality in everything I produce.
+                    </p>
+                    
+                    <div style="display: flex; gap: 20px;">
+                        <div style="background: rgba(56, 189, 248, 0.1); padding: 20px; border-radius: 12px; border: 1px solid rgba(56, 189, 248, 0.2); flex: 1;">
+                            <h3 style="color: var(--primary-color); font-size: 24px; margin-bottom: 5px;">3+</h3>
+                            <p style="font-size: 14px; color: var(--text-secondary);">Years Experience</p>
+                        </div>
+                        <div style="background: rgba(56, 189, 248, 0.1); padding: 20px; border-radius: 12px; border: 1px solid rgba(56, 189, 248, 0.2); flex: 1;">
+                            <h3 style="color: var(--primary-color); font-size: 24px; margin-bottom: 5px;">20+</h3>
+                            <p style="font-size: 14px; color: var(--text-secondary);">Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 80px;" class="page-header">
+            <h1>Let's <span>Connect</span></h1>
+            <p>Feel free to reach out for collaborations or just a friendly chat.</p>
+            
+            <div class="glass-card" style="max-width: 600px; margin: 40px auto 0; text-align: left;">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="input-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="margin-top: 10px; width: 100%; border: none; cursor: pointer;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
